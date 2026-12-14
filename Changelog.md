@@ -2,6 +2,13 @@
 
 See also the [releases](https://github.com/eduardoabreu81/anima-reference-forge-neo/releases).
 
+## v0.3.0 - Runs On reForge
+
+- **Runs on reForge** - the same install now also works on [reForge](https://github.com/Panchovix/stable-diffusion-webui-reForge) (Panchovix, Gradio 6), which loads Anima on ComfyUI's code; the extension adds only what reForge lacks and changes no reForge file
+- **Both methods there** - Ref Adapter and Role Ref KV, switched on by their LoRA tag with the same settings; at CFG 1 the reference guidance runs as 1, as on Forge Neo
+- **Reference picture on reForge** - in the extension's own Anima Reference accordion (reForge has no ImageStitch); hires fix gets an exact-size reference too
+- **Forge Neo unchanged** - the same pictures as v0.2.0, pixel for pixel
+
 ## v0.2.0 - Switched On by the LoRA Tag
 
 - **No panel** - add the method's LoRA to the prompt and the reference picture to **ImageStitch Integrated**, as Forge Neo's Anima Edit works; the tag's weight is the strength and the file tells which method to run
