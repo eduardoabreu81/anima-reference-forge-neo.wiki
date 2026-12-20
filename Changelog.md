@@ -2,6 +2,10 @@
 
 See also the [releases](https://github.com/eduardoabreu81/anima-reference-forge-neo/releases).
 
+## v0.4.1 - Off reForge's Verified List
+
+- **Off reForge's list of verified scripts** - the extension no longer adds itself to it, so reForge decides which scripts it has verified. reForge's notice about scripts not verified with a model family may name this extension again
+
 ## v0.4.0 - Anima 2.9B On reForge
 
 - **Anima 2.9B models on reForge** - Ref Adapter and Role Ref KV, trained on 28 blocks, now run on the deeper 2.9B models there too, spread over their blocks with Forge Neo's own block mapping
